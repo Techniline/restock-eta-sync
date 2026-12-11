@@ -4,9 +4,9 @@
     "productId": "gid://shopify/Product/7590359334996",
     "eta": "2026-11-30"
   },
-  "STRIKEMULTIPAD": {
-    "variantId": "gid://shopify/ProductVariant/31320663851092",
-    "productId": "gid://shopify/Product/4386924167252",
+  "NITROPROXLKIT": {
+    "variantId": "gid://shopify/ProductVariant/42066466275412",
+    "productId": "gid://shopify/Product/7683548545108",
     "eta": "2026-11-30"
   },
   "EP4000": {
@@ -322,6 +322,11 @@
   "ECMPRO": {
     "variantId": "gid://shopify/ProductVariant/47412422836308",
     "productId": "gid://shopify/Product/10261312995412",
+    "eta": "2027-01-30"
+  },
+  "PMP1680S": {
+    "variantId": "gid://shopify/ProductVariant/31319880761428",
+    "productId": "gid://shopify/Product/4386564210772",
     "eta": "2027-01-30"
   },
   "112DUALVCO": {
