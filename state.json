@@ -104,6 +104,11 @@
     "productId": "gid://shopify/Product/4386603466836",
     "eta": "2026-12-30"
   },
+  "EP2000": {
+    "variantId": "gid://shopify/ProductVariant/31319913857108",
+    "productId": "gid://shopify/Product/4386580955220",
+    "eta": "2026-12-30"
+  },
   "B115D": {
     "variantId": "gid://shopify/ProductVariant/31319899766868",
     "productId": "gid://shopify/Product/4386576760916",
