@@ -319,6 +319,11 @@
     "productId": "gid://shopify/Product/6782256349268",
     "eta": "2027-01-11"
   },
+  "VS1520": {
+    "variantId": "gid://shopify/ProductVariant/31319890657364",
+    "productId": "gid://shopify/Product/4386571321428",
+    "eta": "2027-01-11"
+  },
   "EPS500MP3": {
     "variantId": "gid://shopify/ProductVariant/31319917527124",
     "productId": "gid://shopify/Product/4386582855764",
