@@ -144,6 +144,11 @@
     "productId": "gid://shopify/Product/4514333032532",
     "eta": "2027-02-08"
   },
+  "WFA20X": {
+    "variantId": "gid://shopify/ProductVariant/32516020011092",
+    "productId": "gid://shopify/Product/4684657492052",
+    "eta": "2027-02-08"
+  },
   "SCM10XT": {
     "variantId": "gid://shopify/ProductVariant/39833723928660",
     "productId": "gid://shopify/Product/6774260006996",
@@ -218,6 +223,11 @@
     "variantId": "gid://shopify/ProductVariant/31695880388692",
     "productId": "gid://shopify/Product/4471483465812",
     "eta": "2027-01-30"
+  },
+  "iX15": {
+    "variantId": "gid://shopify/ProductVariant/39539184173140",
+    "productId": "gid://shopify/Product/6674305089620",
+    "eta": "2027-03-08"
   },
   "B2031APC": {
     "variantId": "gid://shopify/ProductVariant/31319907106900",
@@ -412,11 +422,6 @@
   "DI600P": {
     "variantId": "gid://shopify/ProductVariant/31319919362132",
     "productId": "gid://shopify/Product/4386583740500",
-    "eta": "2027-01-11"
-  },
-  "X2222USB": {
-    "variantId": "gid://shopify/ProductVariant/31319863001172",
-    "productId": "gid://shopify/Product/4386553200724",
     "eta": "2027-01-11"
   },
   "WASPDELUXE": {
