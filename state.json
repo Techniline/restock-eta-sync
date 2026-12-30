@@ -84,6 +84,11 @@
     "productId": "gid://shopify/Product/4386921873492",
     "eta": "2027-02-08"
   },
+  "AWM700UH": {
+    "variantId": "gid://shopify/ProductVariant/32778987274324",
+    "productId": "gid://shopify/Product/4746868031572",
+    "eta": "2027-02-26"
+  },
   "AWM495V2": {
     "variantId": "gid://shopify/ProductVariant/32516019781716",
     "productId": "gid://shopify/Product/4684657262676",
@@ -567,6 +572,11 @@
   "MR12": {
     "variantId": "gid://shopify/ProductVariant/39599979397204",
     "productId": "gid://shopify/Product/6698826137684",
+    "eta": "2027-01-30"
+  },
+  "ADA8200": {
+    "variantId": "gid://shopify/ProductVariant/32377774014548",
+    "productId": "gid://shopify/Product/4641372143700",
     "eta": "2027-01-30"
   },
   "MO240CKPRO": {
