@@ -149,6 +149,11 @@
     "productId": "gid://shopify/Product/4514333032532",
     "eta": "2027-02-08"
   },
+  "WFB18X": {
+    "variantId": "gid://shopify/ProductVariant/32516020109396",
+    "productId": "gid://shopify/Product/4684657590356",
+    "eta": "2027-02-08"
+  },
   "SCM10XT": {
     "variantId": "gid://shopify/ProductVariant/39833723928660",
     "productId": "gid://shopify/Product/6774260006996",
@@ -158,6 +163,11 @@
     "variantId": "gid://shopify/ProductVariant/31320635310164",
     "productId": "gid://shopify/Product/4386907947092",
     "eta": "2027-02-26"
+  },
+  "CS6081T": {
+    "variantId": "gid://shopify/ProductVariant/31320636784724",
+    "productId": "gid://shopify/Product/4386908667988",
+    "eta": "2027-02-08"
   },
   "CSD8401T": {
     "variantId": "gid://shopify/ProductVariant/39833752830036",
@@ -243,6 +253,11 @@
     "variantId": "gid://shopify/ProductVariant/42886051561556",
     "productId": "gid://shopify/Product/7894882943060",
     "eta": "2027-03-08"
+  },
+  "DR110DSP": {
+    "variantId": "gid://shopify/ProductVariant/31321369608276",
+    "productId": "gid://shopify/Product/4387191193684",
+    "eta": "2027-01-30"
   },
   "DR18SUB": {
     "variantId": "gid://shopify/ProductVariant/39868414328916",
